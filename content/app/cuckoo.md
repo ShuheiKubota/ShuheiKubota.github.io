@@ -18,6 +18,7 @@ date: 2026-12-13T09:00:00+09:00
 ## 使い方
 
 - [Cuckoo](/siteapp/cuckoo/cuckoo.html)
+{{< install manifest="/siteapp/cuckoo/manifest.json" />}}
 
 上記のリンクをクリックするとすぐ使いはじめられます。  
 リンクを右クリックしてダウンロードするとローカル環境で管理できます。

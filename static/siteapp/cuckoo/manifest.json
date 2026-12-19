@@ -1,0 +1,9 @@
+{
+  "id": "/siteapp/cuckoo/cuckoo.html",
+  "name": "Cuckoo",
+  "icons": [
+    { "src": "cuckoo.png", "type": "image/png" }
+  ],
+  "start_url": "/siteapp/cuckoo/cuckoo.html",
+  "display": "standalone"
+}
